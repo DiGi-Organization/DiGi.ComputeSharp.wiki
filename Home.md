@@ -6,6 +6,9 @@ A high-performance computation utility library utilizing the ComputeSharp librar
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)
 
+### 📄 Pages
+*   [Benchmark](Benchmark) — GPU vs. CPU performance and correctness benchmarks
+
 ---
 
 ## 🌐 DiGi Ecosystem
