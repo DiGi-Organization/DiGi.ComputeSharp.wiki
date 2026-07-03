@@ -92,5 +92,5 @@ Debug flatters the GPU column because the CPU loop is not JIT-optimized (11.58×
 5. Record the machine spec, fully namespace-qualified method names, the result table, and the analysis on this page.
 
 *This page follows the shared DiGi benchmark-page standard. See also the
-[DiGi.Core Benchmark](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki/Benchmark) hub (CPU query
-comparisons across the ecosystem).*
+[DiGi.Geometry Benchmark](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki/Benchmark) page
+(native CPU query comparisons).*
