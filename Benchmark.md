@@ -8,12 +8,12 @@ All benchmarks live as `[Fact]` tests in the `DiGi.ComputeSharp.xUnit` test proj
 
 ## Test machine spec
 
-| | |
+| Component | Specification |
 |---|---|
 | CPU | AMD Ryzen 9 9950X, 16 cores / 32 threads (`Environment.ProcessorCount = 32`) |
 | GPU | NVIDIA GeForce RTX 5090 (secondary: AMD Radeon integrated graphics) |
 | RAM | 61.4 GB |
-| OS | Windows 11 Pro |
+| OS | Windows 11 Pro (10.0.26200) |
 | .NET SDK | 10.0.301 |
 | Build config | Release (unless noted) |
 
@@ -89,4 +89,8 @@ Debug flatters the GPU column because the CPU loop is not JIT-optimized (11.58×
 2. Expose the sweep size(s) as a single `const`/`static readonly` field at the top of the class so the benchmark can be scaled up for a one-off stress run and back down for fast everyday runs.
 3. Warm up (small batch) before timing to exclude shader compilation / JIT cost.
 4. Assert cross-implementation agreement (hit counts / result values) so timing comparisons are guaranteed to cover equivalent work.
-5. Record the machine spec, the result table, and the analysis on this page.
+5. Record the machine spec, fully namespace-qualified method names, the result table, and the analysis on this page.
+
+*This page follows the shared DiGi benchmark-page standard. See also the
+[DiGi.Core Benchmark](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki/Benchmark) hub (CPU query
+comparisons across the ecosystem).*
