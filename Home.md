@@ -1,5 +1,3 @@
-# DiGi.ComputeSharp Wiki
-
 A high-performance computation utility library utilizing the ComputeSharp library to offload heavy geometric and spatial calculations to the GPU via HLSL shaders.
 
 * **Target Framework:** `net10.0`
