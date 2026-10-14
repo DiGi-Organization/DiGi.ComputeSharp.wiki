@@ -1,6 +1,6 @@
 # Benchmark
 
-Performance and correctness benchmarks comparing the GPU-accelerated `DiGi.ComputeSharp` kernels against equivalent CPU implementations, primarily the native [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki) library.
+Performance and correctness benchmarks comparing the GPU-accelerated `DiGi.ComputeSharp` kernels against equivalent CPU implementations, primarily the native [DiGi.Geometry](https://github.com/DiGi-Organization/DiGi.Geometry/wiki) library.
 
 All benchmarks live as `[Fact]` tests in the `DiGi.ComputeSharp.xUnit` test project (`DiGi.Test/DiGi.ComputeSharp.xUnit/Facts/`), so they can be re-run and re-verified at any time rather than treated as a one-off snapshot.
 
@@ -92,5 +92,5 @@ Debug flatters the GPU column because the CPU loop is not JIT-optimized (11.58×
 5. Record the machine spec, fully namespace-qualified method names, the result table, and the analysis on this page.
 
 *This page follows the shared DiGi benchmark-page standard. See also the
-[DiGi.Geometry Benchmark](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki/Benchmark) page
+[DiGi.Geometry Benchmark](https://github.com/DiGi-Organization/DiGi.Geometry/wiki/Benchmark) page
 (native CPU query comparisons).*
